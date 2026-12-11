@@ -19,7 +19,7 @@ AI at Linktree. Previously co-founded Fingertip and VenueSafe.
 - [Blode Icons](https://github.com/mblode/icons): Icon library for design engineers
 - [Twig Language 2](https://github.com/mblode/vscode-twig-language-2): Twig syntax and formatting for VS Code
 - [Convene](https://github.com/mblode/convene): Meeting transcription for macOS
-- [Canvas Kit](https://github.com/mblode/canvas): Infinite-canvas shadcn registry: pan, zoom, drag, and folder cards
+- [Canvas Kit](https://github.com/mblode/canvas-kit): Infinite-canvas shadcn registry: pan, zoom, drag, and folder cards
 - [React Vello](https://github.com/mblode/react-vello): React renderer powered by Vello, Rust, and WASM
 - [DnD Grid](https://github.com/mblode/dnd-grid): Draggable, resizable grid layout for React
 - [Ghostwriter](https://github.com/mblode/ghostwriter): Draft messages in your own voice, not a model's
